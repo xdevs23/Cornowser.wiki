@@ -8,7 +8,7 @@ It is intended to be a **fast**, **modern** and **inituitive** browser.
 
 # License
 
-Cornowser is licensed with the MIT license.
+Cornowser is licensed under the MIT license.
 
 Read more [here](https://github.com/xdevs23/Cornowser#license)
 
