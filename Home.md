@@ -31,10 +31,15 @@ The browser is currently available in 3 languages:
  - English
  - German
  - Portuguese
+ - Italian
 
 Feel free to fork the project, add languages and create a pull request!
 
 Your contribution will be added here.
+
+Translations by:
+ - English, German & Portuguese by [xdevs23](http://github.com/xdevs23)
+ - Italian by [DavideV](https://play.google.com/store/search?q=pub:DavideV)
 
 # XDA Thread
 
