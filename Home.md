@@ -26,7 +26,7 @@ The browser includes an updater which is used to get the latest updates fast and
 
 # Languages
 
-The browser is currently available in 3 languages:
+The browser is currently available in 4 languages:
 
  - English
  - German
