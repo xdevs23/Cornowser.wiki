@@ -26,12 +26,13 @@ The browser includes an updater which is used to get the latest updates fast and
 
 # Languages
 
-The browser is currently available in 4 languages:
+The browser is currently available in following languages:
 
  - English
  - German
  - Portuguese
  - Italian
+ - Spanish
 
 Feel free to fork the project, add languages and create a pull request!
 
@@ -40,6 +41,7 @@ Your contribution will be added here.
 Translations by:
  - English, German & Portuguese by [xdevs23](http://github.com/xdevs23)
  - Italian by [DavideV](https://play.google.com/store/search?q=pub:DavideV)
+ - Spanish by [Greck98](https://github.com/Greck98)
 
 # XDA Thread
 
