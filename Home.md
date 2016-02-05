@@ -30,9 +30,10 @@ The browser is currently available in following languages:
 
  - English
  - German
- - Portuguese
+ - Portuguese (Not complete, yet)
  - Italian
  - Spanish
+ - French
 
 Feel free to fork the project, add languages and create a pull request!
 
@@ -42,6 +43,7 @@ Translations by:
  - English, German & Portuguese by [xdevs23](http://github.com/xdevs23)
  - Italian by [DavideV](https://play.google.com/store/search?q=pub:DavideV)
  - Spanish by [Greck98](https://github.com/Greck98)
+ - French by [Primokorn](https://github.com/Primokorn)
 
 # XDA Thread
 
