@@ -102,7 +102,7 @@ Then change version info in `app/build.gradle` and build using the following com
 ```
 source prepareupdate.sh <version name> <version code> <release type>
 ```
-Version name is e. g. 1.0.7.7
+Version name is e. g. 1.0.7.7<br />
 Version code is the date of release including release type e. g. 2016050230 for a beta release on 2nd of May 2016. See the comments in `app/build.gradle` for more information.
 
 
