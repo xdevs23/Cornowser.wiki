@@ -50,6 +50,10 @@ Translations by:
 Visit our [XDA Thread](http://forum.xda-developers.com/android/apps-games/app-cornowser-t3287890).
 You can ask something, take a look at the screenshots and create feature requests, as well as bug reports.
 
+# Building Cornowser
+
+To build Cornowser, see [this guide](https://github.com/xdevs23/Cornowser/wiki/Building-Cornowser).
+
 # Contributors
 
 Currently our team consists of following contributors:
