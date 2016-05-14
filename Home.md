@@ -44,6 +44,7 @@ Translations by:
  - Italian by [DavideV](https://play.google.com/store/search?q=pub:DavideV)
  - Spanish by [Greck98](https://github.com/Greck98)
  - French by [Primokorn](https://github.com/Primokorn)
+ - Polish by [DanielPedyna](https://github.com/DanielPedyna)
 
 # XDA Thread
 
@@ -58,8 +59,8 @@ To build Cornowser, see [this guide](https://github.com/xdevs23/Cornowser/wiki/B
 
 Currently our team consists of following contributors:
 
- - [xdevs23](http://github.com/xdevs23)
- - [Thunderbottom](http://github.com/Thunderbottom)
+ - [xdevs23](http://github.com/xdevs23) (Owner, maintainer, main developer)
+ - [Thunderbottom](http://github.com/Thunderbottom) (Developer, supporter)
 
 <hr>
 
