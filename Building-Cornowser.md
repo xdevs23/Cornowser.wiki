@@ -76,7 +76,7 @@ If you want to download a specific version of Cornowser, download the source cod
 ## Preparing to build
 
 To build Cornowser you shall have a private keystore. Please create one using e. g. Android Studio and save it as privatekey.jks in the root of the Cornowser project directory.
-Make sure that you don't loose your private key.
+Make sure that you don't lose your private key.
 
 ## Building
 
