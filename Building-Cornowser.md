@@ -17,23 +17,24 @@ We recommend using a Debian based linux distribution.
 
 For best experience, we recommend you to add the platform tools to your `PATH`.
 
+<div>
 1. Open your `.bashrc`
-
+</div>
 ```
 nano ~/.bashrc
 ```
-
+<div>
 2. Scroll to the bottom and add following lines at the end
-
+</div>
 ```
 export ANDROID_SDK_HOME="/path/to/your/android-sdk"
 export ANDROID_HOME="$ANDROID_SDK_HOME"
 
 export PATH="$ANDROID_HOME/platform-tools:$PATH"
 ```
-
+<div>
 3. Import your `.bashrc`
-
+</div>
 ```
 source ~/.bashrc
 ```
