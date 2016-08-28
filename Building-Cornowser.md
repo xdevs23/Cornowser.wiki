@@ -18,7 +18,7 @@ We recommend using a Debian based linux distribution.
 For best experience, we recommend you to add the platform tools to your `PATH`.
 
 <div>
-1. Open your `.bashrc`
+1. Open your <code>.bashrc</code>
 </div>
 ```
 nano ~/.bashrc
@@ -33,7 +33,7 @@ export ANDROID_HOME="$ANDROID_SDK_HOME"
 export PATH="$ANDROID_HOME/platform-tools:$PATH"
 ```
 <div>
-3. Import your `.bashrc`
+3. Import your <code>.bashrc</code>
 </div>
 ```
 source ~/.bashrc
@@ -110,6 +110,6 @@ Note: Versioning can change in future. Be prepared.
 
 ***
 
-# **Cornowser distributions MUST be released as OPEN SOURCE PROJECTS and MUST CONTAIN CLEAR AND PROPER CREDITS TO US AND OUR DEVELOPMENT.**
+<div><h1><strong>Cornowser distributions <i><u>MUST</u></i> be released as OPEN SOURCE PROJECTS and MUST CONTAIN CLEAR AND PROPER CREDITS TO US AND OUR DEVELOPMENT.</strong></h1></div>
 
 ***
