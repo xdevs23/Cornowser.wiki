@@ -10,34 +10,34 @@ It is possible that most steps work on Mac OS X as well.
 ##### Requirements
 ```
 Android SDK
+bash or similar shell
 ```
 
 We recommend using a Debian based linux distribution.
 
-For best experience, we recommend you to use an alias for adb or symlinking it as a system binary.
-This step is optional and only necessary for using our automatic debug scripts.
+For best experience, we recommend you to add the platform tools to your `PATH`.
 
-###### Symlinking as system binary (system-wide)
+1. Open your `.bashrc`
 
-Use following command in your terminal:
 ```
-sudo ln -s ANDROID_SDK_PATH/platform-tools/adb /usr/bin/adb
+nano ~/.bashrc
 ```
 
-Instead of `ANDROID_SDK_PATH` use your own Android SDK path.
+2. Scroll to the bottom and add following lines at the end
 
-###### Creating an alias (for current user)
-
-Use following command in your terminal:
 ```
-echo "alias adb=\"ANDROID_SDK_PATH/platform-tools/adb\"">>~/.bashrc
-```
-This will add an alias for adb to your `.bashrc` file.
+export ANDROID_SDK_HOME="/path/to/your/android-sdk"
+export ANDROID_HOME="$ANDROID_SDK_HOME"
 
-Make sure to import the alias by using following command:
+export PATH="$ANDROID_HOME/platform-tools:$PATH"
+```
+
+3. Import your `.bashrc`
+
 ```
 source ~/.bashrc
 ```
+
 This step is automatically made when starting a new terminal session.
 
 ## Downloading the source
@@ -91,11 +91,11 @@ Now use this command:
 ```
 source debugapp.sh
 ```
-It will build, install and open Cornowser and start logcat capture for Cornowser.
+It will build, install, open Cornowser and start logcat output.
 
 ## Publishing OTA updates
 
-If you want to publish OTA updates for your own Cornowser distribution, change the URLs to your repository in `app/src/main/java/io/xdevs23/cornowser/browser/updater/UpdaterStorage.java`. You usually only need to change the variable `URL_RAW_CB_GITHUB_REPO` by changing the github username.
+If you want to publish OTA updates for your own Cornowser distribution, change the URLs to your repository in `app/src/main/java/io/xdevs23/cornowser/browser/updater/UpdaterStorage.java`. You usually only need to change the variable `URL_RAW_CB_GITHUB_REPO` by changing the github username. Please double-check all URLs and create new repositories if necessary.
 
 Then change version info in `app/build.gradle` and build using the following command:
 
@@ -105,7 +105,7 @@ source prepareupdate.sh <version name> <version code> <release type>
 Version name is e. g. 1.0.7.7<br />
 Version code is the date of release including release type e. g. 2016050230 for a beta release on 2nd of May 2016. See the comments in `app/build.gradle` for more information.
 
-
+Note: Versioning can change in future. Be prepared.
 
 ***
 
