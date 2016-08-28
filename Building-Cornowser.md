@@ -9,7 +9,7 @@ It is possible that most steps work on Mac OS X as well.
 
 ##### Requirements
 ```
-Gradle (Please use Android Studio)
+Android SDK
 ```
 
 We recommend using a Debian based linux distribution.
